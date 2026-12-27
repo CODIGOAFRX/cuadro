@@ -199,6 +199,7 @@ fn atiende(mut s: TcpStream, foto: &FotoViva, control: &Arc<Control>, ficha: &st
         _ if !de_casa => ("403 Forbidden", "text/plain", b"No permitido".to_vec()),
         ("GET", "/") => ("200 OK", "text/html", include_str!("../ui/index.html").replace("{{ficha}}", ficha).into_bytes()),
         ("GET", "/estilo.css") => ("200 OK", "text/css", include_bytes!("../ui/estilo.css").to_vec()),
+        ("GET", "/transiciones.css") => ("200 OK", "text/css", include_bytes!("../ui/transiciones.css").to_vec()),
         ("GET", "/mapa.js") => ("200 OK", "text/javascript", include_bytes!("../ui/mapa.js").to_vec()),
         ("GET", "/fuente.js") => ("200 OK", "text/javascript", include_bytes!("../ui/fuente.js").to_vec()),
         ("GET", "/icono.svg") => ("200 OK", "image/svg+xml", include_bytes!("../ui/icono.svg").to_vec()),
