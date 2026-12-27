@@ -1,6 +1,6 @@
 [package]
 name = "cuadro"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2021"
 description = "Dibuja solo lo que tienes corriendo en local y quién habla con quién"
 
